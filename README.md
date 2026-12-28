@@ -9,7 +9,7 @@ The Aygyt Academy web site, in English, Russian and Turkmen. It is plain HTML, C
 | `style.css` | Design. The colors are at the top, under `:root` |
 | `script.js` | Languages, event countdown, mobile menu and contact form |
 | `images/` | Logo. `logo.svg` is the small, sharp version of `logo.png` |
-| `fonts/` | Wix Madefor, served from this site (SIL Open Font License) |
+| `fonts/` | Onest, served from this site (SIL Open Font License) |
 
 ## Change a text
 
@@ -17,9 +17,9 @@ Edit the English in `index.html`. Its `data-i18n="..."` name is the key to chang
 
 ## Add an event
 
-1. In `index.html`, copy one `<article class="event">` in the events section.
+1. In `index.html`, copy one `<article class="event">` in the events panel.
 2. Give its texts new `data-i18n` names and add them to `translations.js`.
-3. When the date is known, set `data-start` and `data-end` (`YYYY-MM-DD`). To show the days left, include `<span class="countdown" hidden></span>`.
+3. When the date is known, set `data-start` and `data-end` (`YYYY-MM-DD`). To show the days left, include `<p class="countdown" hidden></p>`.
 
 ## Link to one language
 

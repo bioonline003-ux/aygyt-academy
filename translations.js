@@ -26,7 +26,6 @@ const translations = {
     event2Title: "Международная научная олимпиада",
     event3Date: "2027, дата будет объявлена",
     event3Title: "Конференция молодых исследователей",
-    eventSoon: "Подробности будут объявлены позже.",
     eventAsk: "Узнать об участии",
 
     aboutTitle: "Об Aygyt Academy",
@@ -66,7 +65,6 @@ const translations = {
     partner3Text: "Сотрудничайте в организации международных олимпиад и академических конкурсов.",
 
     newsTitle: "Последние новости и объявления",
-    news1Tag: "Объявление",
     news1Title: "Официальный запуск Aygyt Academy",
     news1Text: "Следите за новыми академическими инициативами, конкурсами и международными возможностями.",
     news2Title: "Предстоящие академические конкурсы",
@@ -115,7 +113,6 @@ const translations = {
     event2Title: "Halkara ylmy olimpiada",
     event3Date: "2027, senesi soň yglan ediler",
     event3Title: "Ýaş ylmy işgärleriň konferensiýasy",
-    eventSoon: "Jikme-jiklikler ýakynda yglan ediler.",
     eventAsk: "Gatnaşmak barada sora",
 
     aboutTitle: "Aygyt Academy barada",
@@ -155,7 +152,6 @@ const translations = {
     partner3Text: "Halkara olimpiadalary we akademiki bäsleşikleri guramak üçin bilelikde işle.",
 
     newsTitle: "Soňky täzelikler we bildirişler",
-    news1Tag: "Bildiriş",
     news1Title: "Aygyt Academy-niň resmi işe başlamagy",
     news1Text: "Täze akademiki başlangyçlar, bäsleşikler we halkara mümkinçilikler barada habarly boluň.",
     news2Title: "Ýakyn wagtda geçiriljek akademiki bäsleşikler",
