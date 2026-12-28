@@ -1,542 +1,269 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>AYGYT ACADEMY | International Academic Excellence</title>
-
-    <meta name="description" content="AYGYT ACADEMY connects students, researchers and educators through international academic competitions, olympiads and conferences.">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aygyt Academy | International academic competitions</title>
+<meta name="description" content="Aygyt Academy connects students, young researchers and educators through international olympiads, academic competitions and conferences.">
+<meta name="theme-color" content="#003f91">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aygyt Academy">
+<meta property="og:description" content="International olympiads, academic competitions and conferences for students, young researchers and educators.">
+<meta property="og:image" content="https://bioonline003-ux.github.io/aygyt-academy/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- HEADER -->
-    <header class="header">
-        <div class="container navbar">
+<!-- Logo shapes, reused below with <use href="#..."> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="739 55 522 559">
+    <path class="r-orange" d="M800 98H910C853 184 829 278 829 370c0 48 6 90 18 122-17 30-35 47-52 47-38 0-56-90-56-179 0-91 21-184 61-262z"/>
+    <path class="r-green" d="M1187 94C1160 70 1130 55 1097 55c-67 0-112 62-135 142-28 98-45 203-79 281-22 53-48 91-86 75 25 37 58 61 96 61 67 0 111-72 134-159 24-88 42-183 70-270 18-56 45-96 90-91z"/>
+    <path class="r-blue" d="M1126 184c24-44 46-70 68-70 41 0 67 96 67 198 0 108-20 197-69 279H1077c48-66 76-151 76-256 0-55-10-110-27-151z"/>
+  </symbol>
+  <symbol id="wordmark" viewBox="0 0 2740 1216">
+    <path fill="currentColor" fill-rule="evenodd" d="M 2394 26 C 2392 28, 2392 29, 2393 30 C 2393 32, 2393 36, 2393 40 C 2393 53, 2393 82, 2394 102 C 2394 124, 2393 134, 2390 136 L 2388 138 2370 138 L 2352 138 2349 140 C 2347 143, 2346 144, 2344 158 C 2343 167, 2340 181, 2338 188 C 2337 190, 2336 195, 2336 197 C 2336 199, 2335 204, 2334 206 C 2333 208, 2332 213, 2332 215 C 2331 219, 2330 224, 2328 233 C 2327 235, 2326 239, 2326 241 C 2324 250, 2323 255, 2323 256 C 2322 256, 2323 257, 2323 258 L 2324 260 2342 260 C 2378 262, 2390 262, 2391 263 C 2393 265, 2393 275, 2394 393 C 2394 466, 2395 517, 2396 523 C 2398 537, 2399 543, 2400 549 C 2409 575, 2408 575, 2414 588 C 2424 611, 2458 644, 2480 652 C 2482 652, 2486 654, 2488 655 C 2494 658, 2519 665, 2541 669 C 2548 670, 2600 670, 2607 669 C 2625 666, 2633 664, 2642 661 C 2669 653, 2673 651, 2685 645 C 2700 638, 2701 637, 2699 630 C 2698 627, 2697 624, 2697 622 C 2695 614, 2694 609, 2692 606 C 2691 604, 2690 601, 2690 599 C 2690 598, 2690 595, 2689 594 C 2687 588, 2684 577, 2683 572 C 2682 567, 2680 561, 2679 556 C 2671 525, 2671 524, 2661 530 C 2629 550, 2582 547, 2564 525 C 2556 516, 2554 512, 2550 493 C 2548 486, 2548 265, 2549 263 C 2551 261, 2584 260, 2664 261 L 2688 262 2690 260 L 2692 258 2692 200 L 2692 142 2690 140 L 2688 138 2620 138 L 2552 138 2550 136 L 2548 134 2548 80 C 2548 40, 2548 26, 2547 25 C 2546 24, 2528 24, 2471 24 L 2396 24 2394 26 M 1388 99 C 1387 99, 1383 100, 1381 100 C 1378 100, 1372 101, 1368 102 C 1363 103, 1356 104, 1352 105 C 1337 107, 1321 112, 1301 120 C 1298 121, 1294 123, 1292 124 C 1283 127, 1264 137, 1242 151 C 1225 161, 1194 189, 1180 206 C 1178 209, 1175 212, 1174 213 C 1173 214, 1170 218, 1168 221 C 1165 225, 1159 233, 1155 238 C 1149 247, 1143 257, 1131 284 C 1127 292, 1122 307, 1120 314 C 1119 319, 1117 326, 1116 331 C 1114 338, 1112 351, 1110 373 C 1108 390, 1109 408, 1112 431 C 1113 441, 1114 445, 1118 461 C 1119 463, 1119 466, 1120 468 C 1126 495, 1152 546, 1167 560 C 1168 561, 1172 565, 1174 568 C 1199 599, 1233 623, 1274 641 C 1277 642, 1282 645, 1285 645 C 1318 660, 1382 667, 1426 662 C 1453 659, 1452 659, 1483 650 C 1509 642, 1550 619, 1570 602 C 1572 599, 1575 597, 1575 597 C 1577 597, 1578 600, 1578 604 C 1576 614, 1574 625, 1572 629 C 1571 631, 1569 635, 1568 637 C 1557 664, 1514 693, 1471 702 C 1467 703, 1461 705, 1458 705 C 1444 708, 1414 711, 1392 711 C 1354 711, 1294 701, 1274 691 C 1272 690, 1267 688, 1263 687 C 1260 685, 1255 683, 1252 683 C 1246 680, 1229 671, 1219 666 C 1208 659, 1209 659, 1197 680 C 1190 690, 1183 703, 1181 707 C 1178 712, 1173 719, 1171 724 C 1158 747, 1156 751, 1153 756 C 1149 762, 1149 764, 1153 767 C 1158 771, 1181 785, 1187 787 C 1194 791, 1205 795, 1212 798 C 1215 799, 1219 801, 1221 802 C 1233 807, 1268 817, 1290 821 C 1302 824, 1306 824, 1340 828 C 1352 830, 1428 830, 1445 828 C 1471 826, 1479 825, 1495 822 C 1499 821, 1504 820, 1507 820 C 1516 818, 1545 810, 1559 804 C 1571 799, 1575 798, 1578 796 C 1595 790, 1629 769, 1641 758 C 1644 755, 1649 750, 1652 748 C 1670 733, 1680 721, 1690 701 L 1698 685 1698 623 C 1699 588, 1699 522, 1700 474 C 1701 426, 1701 338, 1702 278 C 1703 217, 1703 162, 1703 155 C 1703 137, 1701 128, 1696 131 C 1695 131, 1671 132, 1642 132 C 1580 132, 1586 131, 1586 144 C 1586 160, 1587 160, 1556 137 C 1546 129, 1536 124, 1513 113 C 1510 112, 1501 109, 1493 107 C 1479 103, 1474 102, 1455 100 C 1444 99, 1391 98, 1388 99 M 306 121 C 305 121, 300 122, 294 122 C 288 123, 279 123, 274 124 C 270 125, 263 125, 258 126 C 241 128, 207 137, 185 146 C 182 147, 178 149, 175 150 C 170 152, 156 159, 138 169 C 129 174, 101 193, 94 199 C 93 200, 89 204, 86 206 C 79 212, 76 215, 69 223 C 64 230, 64 230, 69 236 C 72 239, 89 262, 99 275 C 113 294, 130 316, 133 318 C 136 321, 137 320, 149 308 C 171 287, 195 270, 220 260 C 223 259, 227 257, 229 256 C 235 254, 253 248, 259 247 C 263 246, 270 245, 275 244 C 283 242, 289 242, 311 242 L 338 242 348 244 C 393 256, 416 277, 420 313 C 421 317, 421 321, 422 324 C 422 326, 422 328, 421 330 L 419 332 372 332 C 297 333, 266 335, 237 340 C 230 341, 230 341, 212 345 C 199 348, 170 357, 157 362 C 150 365, 124 379, 115 384 C 91 401, 66 431, 58 454 C 57 456, 55 460, 54 462 C 53 465, 52 468, 52 471 C 51 473, 50 476, 50 479 C 47 491, 46 527, 48 540 C 48 543, 49 548, 50 551 C 51 555, 52 560, 57 574 C 65 593, 80 614, 101 632 C 109 639, 117 644, 132 651 C 146 658, 147 658, 166 665 C 178 669, 181 670, 197 672 C 241 679, 301 674, 323 663 C 326 662, 332 660, 338 658 C 358 651, 361 649, 374 641 C 384 634, 394 627, 401 620 C 404 617, 409 612, 412 610 C 415 608, 418 605, 419 604 C 420 602, 422 600, 423 599 L 425 597 426 598 L 428 599 428 629 L 428 658 430 660 L 432 662 501 662 C 557 662, 570 662, 571 661 C 572 660, 572 617, 572 507 C 573 424, 573 353, 573 351 C 573 342, 571 304, 570 297 C 568 278, 567 274, 566 270 C 565 268, 565 264, 564 262 C 563 256, 559 247, 557 241 C 555 238, 553 233, 552 231 C 551 228, 547 221, 544 215 L 538 205 521 188 C 486 153, 439 131, 382 124 C 362 121, 307 119, 306 121 M 565 134 C 564 136, 568 149, 578 168 C 581 175, 585 184, 587 188 C 589 192, 592 200, 595 206 C 598 212, 602 221, 604 226 C 614 247, 618 257, 628 277 C 633 289, 639 301, 640 304 C 641 306, 643 311, 644 314 C 646 319, 652 331, 671 372 C 676 382, 681 393, 682 396 C 685 403, 691 416, 699 434 C 708 453, 715 469, 719 478 C 722 486, 729 500, 733 509 C 734 512, 739 522, 743 531 C 747 540, 753 554, 757 562 C 761 570, 765 579, 766 582 C 767 584, 769 589, 770 592 C 771 595, 774 601, 776 606 C 785 624, 785 626, 781 634 C 779 637, 778 641, 778 642 C 778 644, 776 649, 771 658 C 745 700, 698 707, 650 676 C 641 670, 640 671, 632 686 C 630 690, 625 698, 623 703 C 620 707, 614 718, 610 726 C 606 734, 600 744, 598 748 C 586 770, 580 781, 581 783 C 585 791, 645 814, 673 818 C 683 820, 734 820, 743 819 C 769 815, 786 811, 796 806 C 821 795, 828 791, 843 780 C 855 771, 858 767, 864 760 C 866 757, 869 754, 869 754 C 880 744, 903 706, 912 684 C 913 681, 916 675, 917 672 C 919 668, 921 662, 923 658 C 924 655, 927 649, 928 646 C 929 643, 931 638, 933 634 C 935 630, 937 625, 938 622 C 939 619, 942 612, 945 606 C 950 594, 955 584, 958 576 C 962 567, 966 557, 970 549 C 972 545, 974 539, 975 536 C 976 533, 978 528, 980 525 C 988 506, 992 497, 995 490 C 997 486, 1000 479, 1002 475 C 1004 471, 1006 465, 1007 462 C 1008 459, 1011 452, 1014 446 C 1017 440, 1020 433, 1021 430 C 1022 427, 1025 420, 1027 415 C 1030 410, 1033 403, 1034 400 C 1035 397, 1039 389, 1042 382 C 1045 375, 1049 367, 1050 364 C 1051 361, 1055 352, 1059 344 C 1063 336, 1066 330, 1066 329 C 1066 327, 1075 306, 1084 288 C 1092 272, 1096 263, 1100 252 C 1101 249, 1104 242, 1107 236 C 1110 230, 1114 220, 1117 214 C 1120 208, 1124 198, 1127 192 C 1130 186, 1133 179, 1134 176 C 1137 169, 1141 160, 1146 147 C 1152 136, 1152 134, 1149 133 C 1148 132, 1122 132, 1072 132 L 996 132 994 133 C 993 134, 992 136, 991 138 C 990 140, 988 145, 986 150 C 981 161, 977 171, 974 178 C 973 181, 970 188, 967 194 C 964 200, 961 207, 960 210 C 959 213, 957 219, 956 222 C 955 225, 951 233, 948 240 C 938 261, 937 264, 935 270 C 934 273, 931 280, 928 286 C 925 292, 922 299, 921 302 C 920 305, 918 310, 917 313 C 915 316, 914 319, 914 320 C 914 321, 913 324, 912 326 C 910 330, 908 335, 901 352 C 899 356, 897 362, 895 365 C 894 368, 892 373, 891 376 C 890 379, 888 384, 887 387 C 885 390, 883 395, 882 398 C 881 400, 877 409, 874 416 C 871 424, 868 430, 868 431 C 868 431, 867 435, 865 438 C 861 448, 859 447, 852 430 C 850 425, 847 417, 843 408 C 842 405, 840 401, 839 398 C 838 395, 836 389, 834 385 C 826 369, 825 365, 822 357 C 820 352, 818 346, 817 343 C 812 334, 803 313, 800 304 C 799 301, 795 292, 791 285 C 788 278, 784 269, 783 266 C 781 260, 780 257, 773 242 C 768 232, 755 201, 749 188 C 746 182, 745 179, 740 166 C 731 144, 727 135, 725 133 C 724 132, 706 132, 645 132 L 566 132 565 134 M 1739 134 C 1738 136, 1739 138, 1745 152 C 1747 156, 1749 161, 1750 164 C 1755 175, 1758 184, 1765 197 C 1768 204, 1772 213, 1773 216 C 1775 223, 1777 226, 1787 248 C 1792 258, 1798 271, 1800 276 C 1810 298, 1813 304, 1817 314 C 1820 320, 1823 328, 1825 332 C 1827 336, 1829 342, 1831 346 C 1833 350, 1836 358, 1839 364 C 1845 378, 1851 391, 1855 400 C 1857 404, 1860 412, 1863 418 C 1866 423, 1868 428, 1868 429 C 1868 430, 1871 436, 1874 443 C 1877 450, 1882 460, 1885 467 C 1888 473, 1893 484, 1897 492 C 1904 507, 1908 516, 1912 526 C 1915 533, 1919 542, 1927 560 C 1931 569, 1934 577, 1934 577 C 1934 578, 1936 583, 1939 588 C 1959 630, 1958 622, 1947 646 C 1940 661, 1929 676, 1918 683 C 1907 691, 1885 697, 1876 695 C 1874 694, 1870 694, 1868 694 C 1864 694, 1854 692, 1844 688 C 1840 687, 1831 682, 1821 675 L 1815 672 1813 673 C 1812 674, 1809 677, 1807 680 C 1798 697, 1795 701, 1793 705 C 1791 707, 1787 716, 1782 725 C 1777 733, 1772 743, 1771 745 C 1764 754, 1751 779, 1751 781 C 1751 789, 1811 813, 1845 818 C 1855 820, 1904 820, 1913 819 C 1947 814, 1956 811, 1983 799 C 2025 779, 2057 740, 2085 676 C 2088 669, 2091 661, 2093 658 C 2096 651, 2098 646, 2105 630 C 2106 627, 2109 621, 2110 618 C 2111 615, 2113 610, 2115 606 C 2117 602, 2119 597, 2120 594 C 2124 584, 2128 575, 2135 560 C 2142 545, 2146 536, 2150 526 C 2152 521, 2154 517, 2161 500 C 2162 497, 2167 487, 2170 480 C 2178 464, 2183 452, 2186 444 C 2189 435, 2194 425, 2199 414 C 2202 408, 2205 400, 2207 396 C 2209 392, 2212 384, 2215 378 C 2218 372, 2221 364, 2223 360 C 2231 341, 2232 338, 2236 330 C 2241 319, 2245 309, 2248 302 C 2249 299, 2253 290, 2256 283 C 2260 276, 2264 266, 2266 261 C 2269 256, 2272 248, 2275 242 C 2278 236, 2282 227, 2285 221 C 2288 214, 2291 206, 2293 202 C 2295 198, 2299 188, 2303 180 C 2318 147, 2323 137, 2323 135 C 2323 132, 2320 132, 2243 132 L 2166 132 2165 134 C 2163 136, 2156 150, 2153 156 C 2153 159, 2151 164, 2149 167 C 2148 171, 2146 176, 2144 179 C 2143 182, 2142 185, 2142 186 C 2142 187, 2140 193, 2137 198 C 2132 209, 2128 218, 2124 228 C 2123 231, 2121 236, 2119 240 C 2117 244, 2115 249, 2114 252 C 2113 255, 2110 261, 2108 266 C 2093 300, 2093 299, 2091 306 C 2089 312, 2088 314, 2082 328 C 2080 333, 2077 340, 2075 344 C 2074 347, 2071 352, 2071 355 C 2070 357, 2068 361, 2067 364 C 2066 367, 2063 373, 2061 378 C 2057 387, 2056 389, 2051 403 C 2049 407, 2047 415, 2045 418 C 2043 422, 2041 428, 2039 432 C 2034 444, 2034 445, 2032 445 C 2030 445, 2029 443, 2028 440 C 2027 437, 2024 430, 2021 424 C 2018 418, 2015 411, 2014 408 C 2013 405, 2011 400, 2010 397 C 2009 394, 2007 389, 2006 386 C 2003 378, 1998 367, 1990 348 C 1982 330, 1980 325, 1978 320 C 1977 317, 1975 311, 1974 308 C 1973 305, 1970 299, 1968 294 C 1966 289, 1963 282, 1961 279 C 1960 275, 1957 270, 1957 268 C 1956 265, 1954 260, 1952 255 C 1950 250, 1946 241, 1943 233 C 1939 226, 1936 220, 1936 219 C 1936 218, 1935 216, 1934 213 C 1933 211, 1930 205, 1928 200 C 1926 195, 1923 189, 1922 186 C 1921 183, 1919 178, 1917 174 C 1915 170, 1913 165, 1912 162 C 1911 159, 1909 154, 1907 150 C 1905 146, 1904 142, 1903 140 C 1902 138, 1901 136, 1900 134 L 1898 132 1819 132 L 1740 132 1739 134 M 1393 175 C 1391 175, 1386 176, 1383 177 C 1318 188, 1258 228, 1228 280 C 1220 294, 1210 315, 1210 318 C 1210 318, 1209 323, 1207 327 C 1206 331, 1204 337, 1204 340 C 1203 342, 1202 347, 1202 351 C 1200 359, 1200 414, 1202 421 C 1202 424, 1203 428, 1204 431 C 1209 454, 1219 479, 1236 503 C 1244 514, 1264 534, 1282 548 C 1288 554, 1316 569, 1326 572 C 1328 573, 1332 575, 1335 576 C 1361 586, 1408 591, 1441 586 C 1463 583, 1477 580, 1489 575 C 1497 571, 1515 563, 1525 559 C 1531 555, 1545 546, 1550 541 C 1551 540, 1555 536, 1558 534 C 1568 526, 1586 506, 1590 500 C 1592 497, 1596 491, 1599 486 C 1605 477, 1612 463, 1614 456 C 1618 447, 1623 432, 1624 426 C 1625 424, 1625 420, 1626 418 C 1630 401, 1630 354, 1626 334 C 1619 296, 1597 255, 1576 238 C 1573 236, 1568 231, 1566 229 C 1552 215, 1529 200, 1512 194 C 1510 193, 1506 191, 1503 190 C 1490 185, 1462 178, 1448 176 C 1438 175, 1397 174, 1393 175 M 1405 216 C 1401 217, 1395 219, 1390 221 C 1385 223, 1380 225, 1378 226 C 1376 226, 1372 228, 1370 229 C 1368 230, 1364 232, 1362 232 C 1360 233, 1356 235, 1353 236 C 1350 237, 1344 240, 1340 241 C 1335 243, 1330 245, 1328 246 C 1326 246, 1322 248, 1320 249 C 1318 250, 1312 252, 1308 254 C 1295 258, 1294 260, 1302 263 C 1304 264, 1308 265, 1310 266 C 1315 268, 1322 271, 1330 274 C 1332 275, 1337 277, 1340 278 L 1345 280 1356 277 C 1363 275, 1369 273, 1370 272 C 1371 271, 1376 270, 1380 268 C 1390 265, 1394 264, 1403 260 C 1412 255, 1414 255, 1420 258 C 1422 259, 1427 261, 1431 262 C 1450 269, 1463 273, 1468 275 C 1472 275, 1477 277, 1481 278 L 1487 280 1502 273 C 1510 269, 1520 265, 1523 264 C 1533 261, 1533 258, 1525 256 C 1521 254, 1515 252, 1501 245 C 1497 243, 1490 241, 1486 240 C 1478 238, 1472 236, 1461 230 C 1452 226, 1416 214, 1413 214 C 1411 214, 1408 215, 1405 216 M 1396 271 C 1373 278, 1373 278, 1373 280 C 1373 282, 1374 283, 1380 285 C 1384 286, 1391 288, 1395 289 C 1399 291, 1405 293, 1408 294 L 1413 296 1421 293 C 1426 292, 1432 289, 1435 288 C 1438 287, 1443 285, 1446 284 C 1452 283, 1454 281, 1452 279 C 1451 277, 1447 276, 1427 270 C 1416 267, 1405 267, 1396 271 M 1357 291 C 1352 292, 1352 294, 1352 306 C 1352 313, 1352 319, 1351 320 C 1349 325, 1350 327, 1362 333 L 1372 338 1385 335 C 1407 330, 1412 330, 1420 331 C 1423 331, 1429 332, 1431 333 C 1433 333, 1439 334, 1443 336 C 1451 338, 1454 339, 1460 336 C 1462 335, 1466 334, 1468 333 C 1470 332, 1472 330, 1474 329 L 1476 326 1476 314 C 1475 293, 1474 291, 1466 291 C 1452 293, 1438 297, 1421 306 C 1412 310, 1412 310, 1394 301 C 1375 293, 1362 289, 1357 291 M 1562 379 C 1559 380, 1548 382, 1538 385 L 1520 389 1505 397 C 1452 423, 1430 458, 1428 524 C 1428 546, 1427 545, 1448 540 C 1465 535, 1469 534, 1497 519 C 1523 505, 1549 475, 1559 448 C 1561 443, 1563 438, 1564 436 C 1567 426, 1571 407, 1572 391 L 1572 382 1570 380 C 1569 379, 1568 378, 1567 378 C 1567 378, 1564 379, 1562 379 M 1255 381 C 1254 382, 1254 384, 1254 388 C 1255 392, 1255 399, 1256 404 C 1256 409, 1257 416, 1258 418 C 1259 420, 1259 425, 1260 427 C 1266 461, 1295 502, 1325 518 C 1330 520, 1336 524, 1341 526 C 1348 530, 1353 532, 1370 538 C 1383 543, 1393 544, 1395 541 C 1396 538, 1396 503, 1394 495 C 1394 491, 1393 486, 1392 484 C 1392 481, 1391 477, 1390 474 C 1389 472, 1387 468, 1386 466 C 1376 437, 1353 413, 1324 399 C 1295 385, 1290 384, 1260 379 C 1258 379, 1256 380, 1255 381 M 326 433 C 325 433, 319 434, 313 434 C 307 434, 300 434, 298 435 C 295 435, 288 437, 281 438 C 265 441, 252 444, 248 446 C 246 447, 243 448, 243 448 C 235 448, 210 469, 203 481 C 199 489, 197 505, 199 512 C 200 514, 201 518, 201 520 C 209 547, 236 562, 278 562 C 287 562, 296 562, 299 561 C 301 561, 308 559, 314 558 C 324 556, 333 553, 346 549 C 381 535, 417 497, 420 470 C 422 452, 421 436, 418 434 L 416 432 372 432 C 348 432, 327 433, 326 433 M 1422 859 C 1421 859, 1418 860, 1416 860 C 1410 860, 1410 859, 1410 895 C 1410 941, 1410 942, 1401 934 C 1384 918, 1351 909, 1330 913 C 1291 921, 1263 946, 1253 980 C 1253 982, 1252 986, 1251 988 C 1250 993, 1250 1032, 1252 1038 C 1253 1040, 1253 1044, 1254 1046 C 1256 1056, 1271 1079, 1282 1089 C 1314 1118, 1384 1117, 1404 1086 C 1408 1080, 1410 1084, 1410 1095 C 1410 1106, 1409 1106, 1431 1106 C 1444 1106, 1450 1106, 1451 1105 C 1452 1104, 1452 1075, 1452 983 L 1452 862 1450 860 L 1448 858 1436 858 C 1430 858, 1423 859, 1422 859 M 612 913 C 586 918, 569 926, 555 941 C 545 950, 542 955, 532 977 C 531 979, 530 983, 530 986 C 529 988, 528 993, 528 997 C 525 1010, 528 1033, 532 1046 C 533 1048, 535 1052, 536 1055 C 544 1077, 567 1098, 588 1105 C 623 1116, 655 1111, 681 1090 C 687 1085, 688 1086, 688 1095 C 688 1101, 688 1102, 690 1104 L 692 1106 710 1106 C 724 1106, 728 1106, 729 1105 C 730 1103, 732 990, 730 944 C 730 915, 732 918, 710 918 L 692 918 690 920 C 688 922, 688 923, 688 929 C 688 938, 687 939, 676 931 C 661 920, 655 918, 637 914 C 627 912, 620 912, 612 913 M 877 913 C 875 913, 871 914, 868 915 C 833 921, 803 948, 792 981 C 789 991, 788 1020, 790 1031 C 794 1050, 798 1060, 809 1074 C 842 1119, 918 1123, 956 1083 C 964 1075, 964 1074, 952 1065 C 948 1062, 943 1058, 942 1056 C 940 1055, 938 1054, 937 1053 L 934 1051 929 1055 C 923 1061, 910 1067, 904 1069 C 887 1072, 884 1072, 870 1068 C 854 1064, 840 1049, 836 1033 C 835 1030, 833 1026, 833 1024 C 832 1020, 832 1003, 834 996 C 839 969, 870 948, 895 953 C 911 957, 913 958, 924 966 L 932 972 935 970 C 936 969, 940 966, 943 964 C 946 961, 950 958, 952 956 C 954 955, 957 952, 958 950 L 960 947 959 944 C 951 932, 927 919, 907 915 C 904 914, 899 913, 897 913 C 891 912, 882 912, 877 913 M 1082 913 C 1022 924, 989 972, 1000 1032 C 1003 1051, 1003 1051, 1008 1061 C 1020 1083, 1042 1101, 1065 1108 L 1073 1110 1092 1110 L 1111 1110 1120 1107 C 1133 1103, 1143 1097, 1152 1089 C 1157 1084, 1158 1085, 1158 1094 C 1158 1101, 1158 1102, 1160 1104 L 1162 1106 1180 1106 C 1194 1106, 1198 1106, 1199 1105 C 1201 1103, 1200 921, 1199 919 C 1198 918, 1194 918, 1180 918 L 1162 918 1160 920 C 1158 922, 1158 923, 1158 928 C 1158 937, 1156 938, 1151 934 C 1138 924, 1129 919, 1118 916 C 1100 912, 1092 911, 1082 913 M 1573 915 C 1563 917, 1559 918, 1548 924 L 1535 931 1527 939 C 1511 954, 1504 967, 1500 986 C 1498 992, 1498 1028, 1500 1035 C 1503 1048, 1502 1047, 1508 1061 C 1533 1116, 1623 1128, 1667 1082 C 1674 1075, 1674 1073, 1668 1069 C 1666 1066, 1661 1061, 1657 1058 C 1648 1050, 1648 1050, 1641 1056 C 1612 1082, 1562 1076, 1547 1044 C 1539 1026, 1541 1024, 1565 1025 C 1571 1025, 1580 1025, 1587 1025 C 1594 1025, 1602 1025, 1606 1025 C 1609 1025, 1628 1025, 1646 1026 L 1680 1026 1682 1024 L 1684 1022 1684 1008 C 1682 955, 1656 923, 1610 915 C 1606 914, 1601 913, 1598 913 C 1592 912, 1586 912, 1573 915 M 1930 913 C 1928 913, 1924 914, 1921 915 C 1910 918, 1897 926, 1888 936 C 1882 942, 1879 942, 1875 937 C 1868 927, 1858 920, 1847 917 L 1839 914 1825 914 L 1811 914 1804 916 C 1793 920, 1786 924, 1780 930 C 1774 936, 1772 936, 1772 928 C 1772 925, 1771 922, 1770 921 L 1768 918 1750 918 L 1732 918 1730 920 L 1728 922 1728 969 C 1729 1032, 1729 1060, 1728 1083 L 1728 1102 1730 1104 L 1732 1106 1751 1106 C 1764 1106, 1770 1106, 1771 1105 C 1772 1104, 1772 1089, 1772 1044 L 1772 984 1776 975 C 1791 946, 1824 944, 1842 970 C 1846 976, 1847 995, 1848 1060 C 1848 1091, 1848 1104, 1849 1105 C 1850 1106, 1854 1106, 1868 1106 L 1886 1106 1888 1104 L 1890 1102 1890 1046 L 1890 991 1893 983 C 1899 965, 1908 956, 1925 953 L 1931 952 1937 953 C 1950 957, 1956 961, 1961 971 C 1965 980, 1965 984, 1966 1045 C 1966 1086, 1966 1104, 1967 1105 C 1968 1106, 1973 1106, 1987 1106 L 2006 1106 2007 1104 C 2009 1101, 2008 972, 2006 964 C 1999 931, 1960 905, 1930 913 M 2038 919 C 2036 919, 2037 921, 2041 931 C 2044 936, 2047 943, 2048 946 C 2053 959, 2055 962, 2061 976 C 2065 984, 2069 994, 2071 998 C 2073 1002, 2077 1012, 2081 1020 C 2088 1035, 2092 1044, 2096 1054 C 2101 1066, 2102 1070, 2106 1078 C 2108 1083, 2111 1090, 2113 1094 L 2116 1101 2112 1110 C 2110 1115, 2106 1123, 2105 1126 C 2098 1142, 2084 1148, 2069 1142 C 2063 1140, 2061 1141, 2060 1145 C 2060 1146, 2059 1149, 2058 1152 C 2057 1154, 2056 1157, 2056 1158 C 2056 1159, 2055 1162, 2054 1165 C 2051 1175, 2052 1176, 2073 1181 C 2076 1182, 2081 1182, 2084 1182 C 2093 1182, 2106 1179, 2113 1175 C 2121 1171, 2134 1158, 2139 1148 C 2143 1140, 2144 1138, 2148 1127 C 2149 1123, 2152 1117, 2154 1112 C 2159 1102, 2163 1091, 2166 1084 C 2168 1079, 2169 1076, 2177 1058 C 2179 1054, 2182 1047, 2184 1043 C 2186 1039, 2188 1033, 2189 1030 C 2190 1027, 2192 1022, 2193 1019 C 2195 1016, 2197 1010, 2199 1007 C 2200 1004, 2202 999, 2203 996 C 2204 993, 2206 989, 2207 987 C 2207 984, 2210 979, 2211 976 C 2213 972, 2216 964, 2219 958 C 2226 943, 2227 940, 2229 934 C 2230 931, 2231 927, 2232 925 C 2233 923, 2234 921, 2233 920 L 2232 918 2212 918 C 2188 918, 2189 918, 2183 935 C 2181 938, 2179 944, 2178 947 C 2177 950, 2175 955, 2174 958 C 2171 965, 2167 976, 2160 992 C 2159 994, 2158 997, 2158 998 C 2158 999, 2157 1002, 2156 1004 C 2155 1007, 2153 1012, 2151 1016 C 2149 1020, 2146 1026, 2145 1030 C 2143 1033, 2142 1037, 2142 1038 C 2142 1039, 2141 1041, 2140 1042 L 2138 1045 2136 1042 C 2135 1041, 2134 1039, 2134 1038 C 2134 1037, 2131 1031, 2128 1024 C 2125 1017, 2121 1009, 2120 1006 C 2117 998, 2112 987, 2108 979 C 2106 975, 2104 969, 2103 966 C 2102 963, 2100 959, 2099 957 C 2093 942, 2089 933, 2087 926 C 2086 924, 2085 922, 2084 920 L 2082 918 2061 918 C 2049 918, 2039 918, 2038 919 M 1576 951 C 1561 956, 1549 968, 1544 985 C 1541 993, 1544 994, 1595 994 C 1644 994, 1642 995, 1638 983 C 1630 958, 1602 944, 1576 951 M 611 954 C 584 962, 564 997, 572 1024 C 572 1026, 573 1030, 574 1032 C 576 1042, 590 1060, 600 1065 C 633 1082, 672 1067, 683 1034 L 686 1026 686 1011 L 686 996 683 989 C 674 962, 639 946, 611 954 M 1090 953 C 1088 953, 1084 954, 1081 955 C 1066 958, 1051 973, 1045 990 L 1042 999 1042 1011 C 1042 1018, 1042 1025, 1043 1026 C 1043 1028, 1045 1032, 1045 1035 C 1049 1047, 1062 1062, 1072 1066 C 1093 1073, 1102 1073, 1122 1067 C 1136 1063, 1151 1045, 1154 1030 C 1155 1028, 1156 1024, 1156 1022 C 1162 1001, 1151 975, 1130 961 C 1120 954, 1100 950, 1090 953 M 1334 954 C 1309 961, 1295 982, 1295 1012 C 1295 1043, 1308 1062, 1335 1070 C 1373 1080, 1406 1054, 1408 1012 L 1408 999 1405 991 C 1395 962, 1363 946, 1334 954"/>
+    <circle cx="1411" cy="390" r="38" fill="#f77f00"/>
+  </symbol>
+</svg>
 
-            <a href="#home" class="logo">
-                <img src="images/logo.png" alt="AYGYT ACADEMY">
-                <span>AYGYT <b>ACADEMY</b></span>
-            </a>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-            <nav class="nav-menu">
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#competitions">Competitions</a>
-    <a href="#partnerships">Partnerships</a>
-    <a href="#news">News</a>
-    <a href="#contact">Contact</a>
+<header class="header">
+  <div class="wrap header-row">
+    <a class="logo" href="#home" aria-label="Aygyt Academy">
+      <svg class="logo-mark" aria-hidden="true"><use href="#mark"/></svg>
+      <svg class="logo-word" aria-hidden="true"><use href="#wordmark"/></svg>
+    </a>
 
-    <div class="language-switcher">
-        <select id="languageSelect" onchange="changeLanguage(this.value)">
-            <option value="en">English</option>
-            <option value="ru">Русский</option>
-            <option value="tk">Türkmençe</option>
-        </select>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-i18n="menu">Menu</button>
+
+    <div class="menu" id="menu">
+      <nav aria-label="Main">
+        <a href="#about" data-i18n="navAbout">About us</a>
+        <a href="#competitions" data-i18n="competitions">Competitions</a>
+        <a href="#conferences" data-i18n="navConferences">Conferences</a>
+        <a href="#partnerships" data-i18n="partnerships">Partnerships</a>
+        <a href="#news" data-i18n="navNews">News</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="tk" lang="tk" aria-label="Türkmençe" aria-pressed="false">TK</button>
+      </div>
     </div>
-</nav>
+  </div>
+</header>
 
-            <button class="menu-toggle" aria-label="Open navigation">
-                ☰
-            </button>
+<main id="main">
 
+  <section class="hero" id="home">
+    <div class="wrap grid">
+      <div class="hero-text">
+        <h1 data-i18n="slogan">Take your step decisively</h1>
+        <p class="lead" data-i18n="heroLead">Empowering the next generation of scientific leaders.</p>
+        <p data-i18n="heroText">Connecting talented minds through international olympiads, academic competitions, conferences and scientific innovation.</p>
+        <div class="actions">
+          <a class="button button-orange" href="#competitions" data-i18n="heroPrimary">Explore competitions</a>
+          <a class="button button-outline" href="#about" data-i18n="heroSecondary">Discover our mission</a>
         </div>
-    </header>
+      </div>
 
-    <!-- HERO -->
-    <main>
-
-        <section class="hero" id="home">
-            <div class="hero-overlay"></div>
-
-            <div class="container hero-content">
-
-                <span class="eyebrow">
-                    INTERNATIONAL ACADEMIC PLATFORM
-                </span>
-
-                <h1>
-                    AYGYT ACADEMY
-                </h1>
-                <div class="hero-slogan">
-    <span class="quote-mark">“</span>
-    <span>Take Your</span>
-    <strong>Step</strong>
-    <span>Decisively</span>
-    <span class="quote-mark">”</span>
-</div>
-
-                <h2>
-                    Empowering the Next Generation of
-                    <span>Scientific Leaders</span>
-                </h2>
-
-                <p>
-                    Connecting talented minds through international
-                    olympiads, academic competitions, conferences
-                    and scientific innovation.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#competitions" class="btn-primary">
-                        Explore Competitions
-                    </a>
-
-                    <a href="#about" class="btn-outline">
-                        Discover Our Mission
-                    </a>
-                 </div>
-            <div class="hero-visual">
-    <div class="photo-frame">
-        <img src="images/my-photo.jpg" alt="AYGYT Academy">
+      <!-- EVENTS
+           To add an event, copy one <article>. data-start and data-end (YYYY-MM-DD) drive the day counter;
+           leave them out while the date is unknown. Add the ru and tk texts to translations.js. -->
+      <section class="events" id="events" aria-labelledby="events-title">
+        <h2 id="events-title" data-i18n="eventsTitle">Upcoming events</h2>
+        <article class="event" data-start="2027-02-12" data-end="2027-02-14">
+          <p class="event-date" data-i18n="event1Date">12–14 February 2027</p>
+          <h3 data-i18n="event1Title">AI for Biodiversity Conservation</h3>
+          <p data-i18n="event1Text">International academic competition</p>
+          <p class="countdown" hidden></p>
+          <a class="button" href="#contact" data-subject="event1Title" data-i18n="eventAsk">Ask about taking part</a>
+        </article>
+        <article class="event">
+          <p class="event-date" data-i18n="event2Date">2027, date to be announced</p>
+          <h3 data-i18n="event2Title">International Science Olympiad</h3>
+        </article>
+        <article class="event">
+          <p class="event-date" data-i18n="event3Date">2027, date to be announced</p>
+          <h3 data-i18n="event3Title">Young Researchers Conference</h3>
+        </article>
+      </section>
     </div>
-    <div class="photo-glow"></div>
-</div>
-        </section>
+  </section>
 
-        <!-- ABOUT -->
-        <section class="section" id="about">
-            <div class="container">
-                <span class="section-label">WHO WE ARE</span>
+  <!-- Every section below uses the same three columns: heading in the first, content in the other two. -->
 
-                <h2>About AYGYT ACADEMY</h2>
-
-                <p>
-                    AYGYT ACADEMY is an emerging academic initiative
-                    dedicated to promoting education, scientific
-                    research and international collaboration.
-                    We aim to create opportunities for students,
-                    young researchers and educators worldwide.
-                </p>
-            </div>
-        </section>
-
-
-<section class="section light-section" id="competitions">
-    <div class="container">
-
-        <span class="section-label">DISCOVER YOUR POTENTIAL</span>
-
-        <h2>Competitions</h2>
-
-        <p>
-            Explore opportunities to demonstrate your knowledge,
-            creativity and scientific abilities.
-        </p>
-
-        <div class="competition-grid">
-
-            <div class="competition-card">
-                <div class="card-icon">🧬</div>
-                <h3>Biology & Ecology</h3>
-                <p>
-                    Discover life sciences, biodiversity
-                    and environmental innovation.
-                </p>
-                <a href="#contact">Learn More →</a>
-            </div>
-
-            <div class="competition-card">
-                <div class="card-icon">🤖</div>
-                <h3>STEM & Technology</h3>
-                <p>
-                    Explore artificial intelligence,
-                    engineering and technology.
-                </p>
-                <a href="#contact">Learn More →</a>
-            </div>
-
-            <div class="competition-card">
-                <div class="card-icon">⚗️</div>
-                <h3>Chemistry & Physics</h3>
-                <p>
-                    Challenge your knowledge through
-                    scientific experiments and theories.
-                </p>
-                <a href="#contact">Learn More →</a>
-            </div>
-
-            <div class="competition-card">
-                <div class="card-icon">🔬</div>
-                <h3>Scientific Projects</h3>
-                <p>
-                    Present innovative research
-                    and original scientific ideas.
-                </p>
-                <a href="#contact">Learn More →</a>
-            </div>
-
-        </div>
+  <section class="section" id="about">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="aboutTitle">About Aygyt Academy</h2>
+      </div>
+      <div class="body">
+        <p class="statement" data-i18n="aboutLead">Aygyt Academy is an emerging academic initiative dedicated to promoting education, scientific research and international collaboration.</p>
+        <p data-i18n="aboutText">We aim to create opportunities for students, young researchers and educators worldwide.</p>
+      </div>
     </div>
-</section>
+  </section>
 
-
-
-<!-- CONFERENCES -->
-<section class="conference-section" id="conferences">
-
-    <div class="container">
-
-        <div class="conference-heading">
-            <span class="section-label">CONNECT • DISCOVER • INNOVATE</span>
-            <h2>Conferences & Events</h2>
-            <p>
-                Bringing together young researchers, students
-                and academic professionals to exchange knowledge,
-                share discoveries and inspire innovation.
-            </p>
-        </div>
-
-        <div class="conference-grid">
-
-            <div class="conference-card">
-                <div class="conference-number">01</div>
-                <span>RESEARCH</span>
-                <h3>Scientific Conferences</h3>
-                <p>
-                    Present research findings, exchange ideas
-                    and explore scientific discoveries.
-                </p>
-            </div>
-
-            <div class="conference-card">
-                <div class="conference-number">02</div>
-                <span>EDUCATION</span>
-                <h3>Academic Seminars</h3>
-                <p>
-                    Learn from experienced educators,
-                    researchers and international experts.
-                </p>
-            </div>
-
-            <div class="conference-card">
-                <div class="conference-number">03</div>
-                <span>INNOVATION</span>
-                <h3>Innovation Forums</h3>
-                <p>
-                    Discover new technologies, creative ideas
-                    and solutions for tomorrow.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="conference-bottom">
-            <p>Knowledge connects the world.</p>
-            <a href="#contact">Become a Participant →</a>
-        </div>
-
+  <section class="section" id="competitions">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="competitions">Competitions</h2>
+        <p data-i18n="competitionsText">Explore opportunities to demonstrate your knowledge, creativity and scientific abilities.</p>
+      </div>
+      <div class="body fields">
+        <a class="field" href="#contact" data-subject="field1Title">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 58V32M32 42C16 42 8 33 8 18c16 0 24 9 24 24zM32 32c0-14 8-22 24-22 0 14-8 22-24 22z"/></svg>
+          <h3 data-i18n="field1Title">Biology and ecology</h3>
+          <p data-i18n="field1Text">Discover life sciences, biodiversity and environmental innovation.</p>
+          <span class="more" data-i18n="learnMore">Learn more</span>
+        </a>
+        <a class="field" href="#contact" data-subject="field2Title">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 18h28v28H18zM27 27h10v10H27zM25 18V8M39 18V8M25 56V46M39 56V46M18 25H8M18 39H8M56 25H46M56 39H46"/></svg>
+          <h3 data-i18n="field2Title">STEM and technology</h3>
+          <p data-i18n="field2Text">Explore artificial intelligence, engineering and technology.</p>
+          <span class="more" data-i18n="learnMore">Learn more</span>
+        </a>
+        <a class="field" href="#contact" data-subject="field3Title">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 8h20M26 8v18L10 50c-2 4 0 7 4 7h36c4 0 6-3 4-7L38 26V8M18 40h28"/></svg>
+          <h3 data-i18n="field3Title">Chemistry and physics</h3>
+          <p data-i18n="field3Text">Challenge your knowledge through scientific experiments and theories.</p>
+          <span class="more" data-i18n="learnMore">Learn more</span>
+        </a>
+        <a class="field" href="#contact" data-subject="field4Title">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10h48M12 10v32h40V10M32 42v8M20 58l12-8 12 8M22 34v-8M32 34V20M42 34v-11"/></svg>
+          <h3 data-i18n="field4Title">Scientific projects</h3>
+          <p data-i18n="field4Text">Present innovative research and original scientific ideas.</p>
+          <span class="more" data-i18n="learnMore">Learn more</span>
+        </a>
+      </div>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- PARTNERSHIPS -->
-<section class="partnership-section" id="partnerships">
-
-    <div class="container">
-
-        <div class="partnership-heading">
-            <span class="section-label">BUILDING GLOBAL CONNECTIONS</span>
-            <h2> Partnerships</h2>
-
-            <p>
-                We believe that meaningful collaboration
-                creates opportunities for educational growth,
-                scientific development and international exchange.
-            </p>
-        </div>
-
-        <div class="partnership-grid">
-
-            <div class="partnership-card">
-                <div class="partnership-icon">🌍</div>
-                <h3>Educational Organizations</h3>
-                <p>
-                    Collaborate with academic organizations
-                    to expand educational opportunities worldwide.
-                </p>
-            </div>
-
-            <div class="partnership-card">
-                <div class="partnership-icon">🏛️</div>
-                <h3>Universities & Institutions</h3>
-                <p>
-                    Develop connections with universities,
-                    research centers and educational institutions.
-                </p>
-            </div>
-
-            <div class="partnership-card">
-                <div class="partnership-icon">🏆</div>
-                <h3>Olympiad Partners</h3>
-                <p>
-                    Work together to organize international
-                    olympiads and academic competitions.
-                </p>
-            </div>
-
-        </div>
-
-        <div class="partnership-cta">
-            <div>
-                <span>LET'S WORK TOGETHER</span>
-                <h3>Become an AYGYT ACADEMY Partner</h3>
-                <p>
-                    Join us in creating new opportunities
-                    for the next generation.
-                </p>
-            </div>
-
-            <a href="mailto:info@aygytacademy.com?subject=Partnership%20Inquiry">
-                Partnership Inquiry →
-            </a>
-        </div>
-
+  <section class="section" id="conferences">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="conferencesTitle">Conferences and events</h2>
+        <p data-i18n="conferencesText">Bringing together young researchers, students and academic professionals to exchange knowledge, share discoveries and inspire innovation.</p>
+        <a class="button" href="#contact" data-subject="conferencesTitle" data-i18n="participant">Become a participant</a>
+      </div>
+      <ul class="body rows">
+        <li>
+          <h3 data-i18n="format1Title">Scientific conferences</h3>
+          <p data-i18n="format1Text">Present research findings, exchange ideas and explore scientific discoveries.</p>
+        </li>
+        <li>
+          <h3 data-i18n="format2Title">Academic seminars</h3>
+          <p data-i18n="format2Text">Learn from experienced educators, researchers and international experts.</p>
+        </li>
+        <li>
+          <h3 data-i18n="format3Title">Innovation forums</h3>
+          <p data-i18n="format3Text">Discover new technologies, creative ideas and solutions for tomorrow.</p>
+        </li>
+      </ul>
     </div>
+  </section>
 
-</section>
-
-
-
-<!-- NEWS SECTION -->
-<section id="news" class="news-section">
-    <div class="container">
-
-        <!-- NEWS HEADING -->
-        <div class="section-heading">
-            <span class="section-subtitle">STAY INFORMED</span>
-            <h2>Latest News & Announcements</h2>
-            <p>
-                Discover the latest updates, upcoming competitions
-                and academic opportunities from AYGYT Academy.
-            </p>
-        </div>
-
-        <!-- NEWS GRID -->
-        <div class="news-grid">
-
-            <!-- NEWS 1 -->
-            <div class="news-card">
-                <div class="news-image">
-                    <img src="images/news1.jpg" alt="AYGYT Academy News">
-                </div>
-                <div class="news-content">
-                    <span class="news-category">ANNOUNCEMENT</span>
-                    <h3>AYGYT Academy Official Launch</h3>
-                    <p>
-                        AYGYT Academy is preparing to create new
-                        opportunities for students and young researchers
-                        through international academic activities.
-                    </p>
-                </div>
-            </div>
-
-            <!-- NEWS 2 -->
-            <div class="news-card">
-                <div class="news-image">
-                    <img src="images/news2.jpg" alt="Academic Competition">
-                </div>
-                <div class="news-content">
-                    <span class="news-category">COMPETITIONS</span>
-                    <h3>International Academic Opportunities</h3>
-                    <p>
-                        Discover upcoming international competitions,
-                        olympiads and scientific challenges for talented
-                        students.
-                    </p>
-                </div>
-            </div>
-
-            <!-- NEWS 3 -->
-            <div class="news-card">
-                <div class="news-image">
-                    <img src="images/news3.jpg" alt="Scientific Conference">
-                </div>
-                <div class="news-content">
-                    <span class="news-category">CONFERENCES</span>
-                    <h3>Supporting Young Researchers</h3>
-                    <p>
-                        AYGYT Academy aims to connect students,
-                        researchers and academic communities through
-                        scientific conferences and collaboration.
-                    </p>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- EVENTS CALENDAR -->
-        <div class="events-calendar">
-
-            <div class="section-heading">
-                <span class="section-subtitle">PLAN AHEAD</span>
-                <h2>Upcoming Events Calendar</h2>
-                <p>
-                    Explore upcoming academic competitions,
-                    olympiads and scientific conferences.
-                </p>
-            </div>
-
-            <!-- EVENTS GRID -->
-            <div class="events-grid">
-
-                <!-- EVENT 1 -->
-                <div class="event-card">
-                    <div class="event-date">
-                        <strong>12–14</strong>
-                        <span>FEB 2027</span>
-                    </div>
-
-                    <div class="event-info">
-                        <span>COMPETITION</span>
-                        <h3>AI for Biodiversity Conservation</h3>
-                        <p>International Academic Competition</p>
-                    </div>
-                </div>
-
-                <!-- EVENT 2 -->
-                <div class="event-card">
-                    <div class="event-date">
-                        <strong>2027</strong>
-                        <span>COMING SOON</span>
-                    </div>
-
-                    <div class="event-info">
-                        <span>OLYMPIAD</span>
-                        <h3>International Science Olympiad</h3>
-                        <p>Details will be announced soon.</p>
-                    </div>
-                </div>
-
-                <!-- EVENT 3 -->
-                <div class="event-card">
-                    <div class="event-date">
-                        <strong>2027</strong>
-                        <span>COMING SOON</span>
-                    </div>
-
-                    <div class="event-info">
-                        <span>CONFERENCE</span>
-                        <h3>Young Researchers Conference</h3>
-                        <p>Details will be announced soon.</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
+  <section class="section" id="partnerships">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="partnerTitle">Become an Aygyt Academy partner</h2>
+        <p data-i18n="partnerText">We believe that meaningful collaboration creates opportunities for educational growth, scientific development and international exchange.</p>
+        <a class="button" href="#contact" data-subject="partnerSubject" data-i18n="partnerButton">Send a partnership inquiry</a>
+      </div>
+      <ul class="body rows">
+        <li>
+          <h3 data-i18n="partner1Title">Educational organizations</h3>
+          <p data-i18n="partner1Text">Collaborate with academic organizations to expand educational opportunities worldwide.</p>
+        </li>
+        <li>
+          <h3 data-i18n="partner2Title">Universities and institutions</h3>
+          <p data-i18n="partner2Text">Develop connections with universities, research centers and educational institutions.</p>
+        </li>
+        <li>
+          <h3 data-i18n="partner3Title">Olympiad partners</h3>
+          <p data-i18n="partner3Text">Work together to organize international olympiads and academic competitions.</p>
+        </li>
+      </ul>
     </div>
-</section>
+  </section>
 
+  <section class="section" id="news">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="newsTitle">Latest news and announcements</h2>
+      </div>
+      <ul class="body rows">
+        <li>
+          <h3 data-i18n="news1Title">Aygyt Academy official launch</h3>
+          <p data-i18n="news1Text">Stay tuned for exciting academic initiatives, competitions and international opportunities.</p>
+        </li>
+        <li>
+          <h3 data-i18n="news2Title">Upcoming academic competitions</h3>
+          <p data-i18n="news2Text">Explore opportunities to demonstrate your knowledge, creativity and scientific skills.</p>
+        </li>
+        <li>
+          <h3 data-i18n="news3Title">Scientific events and conferences</h3>
+          <p data-i18n="news3Text">Connect with young researchers and discover new ideas through academic events.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-<section id="contact" class="contact-section">
-    <div class="container">
-        <div class="section-heading">
-            <span class="section-subtitle">GET IN TOUCH</span>
-            <h2>Contact AYGYT ACADEMY</h2>
-            <p>Have a question or interested in collaboration? We would be happy to hear from you.</p>
-        </div>
-
-        <div class="contact-wrapper">
-
-            <div class="contact-info">
-                <h3>Let's Connect</h3>
-                <p>Join us in creating new academic opportunities and inspiring the next generation of young researchers.</p>
-
-                <div class="contact-item">
-                    <strong>Email</strong>
-                    <p>info@aygytacademy.com</p>
-                </div>
-
-                <div class="contact-item">
-                    <strong>Location</strong>
-                    <p>Turkmenistan</p>
-                </div>
-
-                <div class="contact-item">
-                    <strong>Partnerships</strong>
-                    <p>We welcome collaboration with universities, educational organizations and academic institutions.</p>
-                </div>
-            </div>
-
-<div class="contact-form">
-    <form action="https://formsubmit.co/gadyrorazberdiyev5@gmail.com" method="POST">
-
+  <section class="section contact" id="contact">
+    <div class="wrap grid">
+      <div class="head">
+        <h2 data-i18n="contactTitle">Contact Aygyt Academy</h2>
+        <p data-i18n="contactText">Have a question or interested in collaboration? We would be happy to hear from you.</p>
+        <dl>
+          <dt data-i18n="email">Email</dt>
+          <dd><a href="mailto:info@aygytacademy.com">info@aygytacademy.com</a></dd>
+          <dt data-i18n="location">Location</dt>
+          <dd data-i18n="country">Turkmenistan</dd>
+        </dl>
+      </div>
+      <form class="body" action="https://formsubmit.co/gadyrorazberdiyev5@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="New Message - AYGYT Academy Website">
-
         <input type="hidden" name="_template" value="table">
-
         <input type="hidden" name="_captcha" value="true">
+        <p class="sent" role="status" hidden data-i18n="sent">Thank you. Your message has been sent.</p>
+        <div class="pair">
+          <label for="name" data-i18n="formName">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="pair">
+          <label for="email" data-i18n="formEmail">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="full">
+          <label for="subject" data-i18n="formSubject">Subject</label>
+          <input id="subject" name="subject" type="text" required>
+        </div>
+        <div class="full">
+          <label for="message" data-i18n="formMessage">Your message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="button" type="submit" data-i18n="formSend">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
 
-        <input type="text"
-               name="name"
-               placeholder="Your Name"
-               required>
-
-        <input type="email"
-               name="email"
-               placeholder="Your Email"
-               required>
-
-        <input type="text"
-               name="subject"
-               placeholder="Subject"
-               required>
-
-        <textarea name="message"
-                  placeholder="Your Message"
-                  rows="6"
-                  required></textarea>
-
-        <button type="submit">Send Message</button>
-
-    </form>
-</div>
-
-    </main>
-
-    <!-- FOOTER -->
-
-    <script src="script.js"></script>
 <footer class="footer">
-    <div class="footer-container">
-
-        <div class="footer-about">
-            <img src="images/logo.png" alt="AYGYT Academy Logo">
-            <p>
-                Empowering young minds through academic competitions,
-                scientific research and international collaboration.
-            </p>
-        </div>
-
-        <div class="footer-links">
-            <h3>Quick Links</h3>
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#competitions">Competitions</a>
-            <a href="#partnerships">Partnerships</a>
-            <a href="#news">News</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Contact Us</h3>
-            <p>Turkmenistan</p>
-            <p>aygytacademy@gmail.com</p>
-            <a href="#contact">Get in Touch</a>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2026 AYGYT ACADEMY. All Rights Reserved.</p>
-    </div>
+  <div class="wrap grid">
+    <svg class="footer-word" role="img" aria-label="Aygyt Academy"><use href="#wordmark"/></svg>
+    <p data-i18n="footerText">Empowering young minds through academic competitions, scientific research and international collaboration.</p>
+    <p>© <span id="year">2026</span> Aygyt Academy. <span data-i18n="rights">All rights reserved.</span></p>
+  </div>
 </footer>
+
+<script src="translations.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
