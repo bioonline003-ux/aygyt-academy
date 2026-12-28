@@ -71,13 +71,7 @@
         <a class="button button-quiet" href="#about" data-i18n="heroSecondary">Discover our mission</a>
       </div>
     </div>
-    <figure class="hero-picture">
-      <svg class="hero-ribbon" aria-hidden="true"><use href="#mark"/></svg>
-      <img src="images/award-ceremony.jpg" width="590" height="698"
-           alt="Three people hold the flag of Turkmenistan and their award certificates on a ceremony floor"
-           data-i18n-alt="photoAlt">
-      <figcaption data-i18n="photoCaption">With the flag of Turkmenistan at an IYSA award ceremony</figcaption>
-    </figure>
+    <svg class="hero-mark" aria-hidden="true"><use href="#mark"/></svg>
   </section>
 
   <!-- EVENTS
@@ -123,7 +117,7 @@
       <h2 data-i18n="competitions">Competitions</h2>
       <p data-i18n="competitionsText">Explore opportunities to demonstrate your knowledge, creativity and scientific abilities.</p>
     </div>
-    <div class="fields">
+    <div class="wrap fields">
       <a class="field field-green" href="#contact" data-subject="field1Title">
         <svg viewBox="0 0 240 200" aria-hidden="true">
           <path class="s-white" d="M120 200V112"/>
@@ -195,12 +189,11 @@
   </section>
 
   <section class="partnerships" id="partnerships">
-    <svg class="partner-ribbon" aria-hidden="true" viewBox="739 55 522 559"><use href="#mark" x="739" y="55" width="522" height="559"/></svg>
     <div class="wrap">
       <div class="partner-top">
         <h2 data-i18n="partnerTitle">Become an Aygyt Academy partner</h2>
         <p data-i18n="partnerText">We believe that meaningful collaboration creates opportunities for educational growth, scientific development and international exchange.</p>
-        <a class="button button-orange" href="#contact" data-subject="partnerSubject" data-i18n="partnerButton">Send a partnership inquiry</a>
+        <a class="button button-light" href="#contact" data-subject="partnerSubject" data-i18n="partnerButton">Send a partnership inquiry</a>
       </div>
       <ul class="partner-list">
         <li>
@@ -222,7 +215,7 @@
   <section class="news wrap" id="news">
     <h2 data-i18n="newsTitle">Latest news and announcements</h2>
     <div class="news-grid">
-      <article class="news-main">
+      <article>
         <p class="tag" data-i18n="news1Tag">Announcement</p>
         <h3 data-i18n="news1Title">Aygyt Academy official launch</h3>
         <p data-i18n="news1Text">Stay tuned for exciting academic initiatives, competitions and international opportunities.</p>
@@ -274,7 +267,7 @@
           <label for="message" data-i18n="formMessage">Your message</label>
           <textarea id="message" name="message" rows="5" required></textarea>
         </div>
-        <button class="button button-orange" type="submit" data-i18n="formSend">Send message</button>
+        <button class="button" type="submit" data-i18n="formSend">Send message</button>
       </form>
     </div>
   </section>

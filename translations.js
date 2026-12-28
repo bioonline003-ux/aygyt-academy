@@ -17,8 +17,6 @@ const translations = {
     heroText: "Объединяем талантливых людей посредством международных олимпиад, академических конкурсов, конференций и научных инноваций.",
     heroPrimary: "Смотреть конкурсы",
     heroSecondary: "Наша миссия",
-    photoAlt: "Три человека держат флаг Туркменистана и наградные сертификаты в зале церемонии",
-    photoCaption: "С флагом Туркменистана на церемонии награждения IYSA",
 
     eventsTitle: "Ближайшие события",
     event1Date: "12–14 февраля 2027",
@@ -108,8 +106,6 @@ const translations = {
     heroText: "Zehinli ýaşlary halkara olimpiadalaryň, akademiki bäsleşikleriň, konferensiýalaryň we ylmy innowasiýalaryň üsti bilen birleşdirýäris.",
     heroPrimary: "Bäsleşiklere göz aýla",
     heroSecondary: "Maksadymyz bilen tanyş",
-    photoAlt: "Üç adam Türkmenistanyň baýdagyny we sylag hatlaryny tutup dur",
-    photoCaption: "IYSA sylag gowşurylyş dabarasynda Türkmenistanyň baýdagy bilen",
 
     eventsTitle: "Ýakyn wagtda geçiriljek çäreler",
     event1Date: "2027-nji ýylyň 12–14-nji fewraly",

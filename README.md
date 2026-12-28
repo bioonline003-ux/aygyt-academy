@@ -8,7 +8,7 @@ The Aygyt Academy web site, in English, Russian and Turkmen. It is plain HTML, C
 | `translations.js` | Russian (`ru`) and Turkmen (`tk`) text |
 | `style.css` | Design. The colors are at the top, under `:root` |
 | `script.js` | Languages, event countdown, mobile menu and contact form |
-| `images/` | Logo and photos. `logo.svg` is the small, sharp version of `logo.png` |
+| `images/` | Logo. `logo.svg` is the small, sharp version of `logo.png` |
 | `fonts/` | Wix Madefor, served from this site (SIL Open Font License) |
 
 ## Change a text

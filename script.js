@@ -5,7 +5,6 @@
 // English is read from the page itself, so index.html is its only source.
 const english = { pageTitle: document.title, partnerSubject: "Partnership inquiry" };
 document.querySelectorAll("[data-i18n]").forEach(el => { english[el.dataset.i18n] = el.textContent; });
-document.querySelectorAll("[data-i18n-alt]").forEach(el => { english[el.dataset.i18nAlt] = el.alt; });
 
 const texts = { en: english, ru: translations.ru, tk: translations.tk };
 let language = "en";
@@ -20,7 +19,6 @@ function setLanguage(next) {
   document.documentElement.lang = language;
   document.title = text("pageTitle");
   document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = text(el.dataset.i18n); });
-  document.querySelectorAll("[data-i18n-alt]").forEach(el => { el.alt = text(el.dataset.i18nAlt); });
   document.querySelectorAll("[data-lang]").forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.lang === language));
   });
